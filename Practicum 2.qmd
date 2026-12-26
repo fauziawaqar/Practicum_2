@@ -1,0 +1,22 @@
+---
+title: "Practicum 2"
+author: "Fauzia Waqar"
+format: typst
+---
+## 1. High points of New York counties
+
+![Map of New York counties with each county's high point, colored by elevation, with the highest point labeled](figures/highpoints_map.png)
+
+The highest high point is Mount Marcy in Essex County, at 5,344 feet. The lowest high point is Battle Hill in Kings County, at 220 feet.
+
+## 2. County population
+
+![Population of New York counties](figures/population_map.png)
+
+The most populous county is Kings County, with 2,646,306 people. The least populous county is Hamilton County, with 5,102 people.
+
+## 3. County population density
+
+![Population density of New York counties](figures/density_map.png)
+
+The most densely populated county is New York County, with about 27,738 people per square kilometer. The least densely populated county is Hamilton County, with about 1.15 people per square kilometer.
